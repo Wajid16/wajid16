@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="58" viewBox="0 0 210 58">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#111827"/><stop offset="100%" stop-color="#1f2937"/></linearGradient></defs>
+<style>
+ .t { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif; font-size:16px; font-weight:700; fill:#f8fafc; letter-spacing:.3px; }
+ .ring { stroke-dasharray:50 520; animation:trace 3s linear infinite; } @keyframes trace { to { stroke-dashoffset:-570; } }
+</style>
+<rect x="1.5" y="1.5" width="207" height="55" rx="14" fill="url(#b)" stroke="#0a66c2" stroke-opacity=".35"/>
+<rect x="1.5" y="1.5" width="207" height="55" rx="14" fill="none" stroke="#0a66c2" stroke-width="2.5" class="ring"/>
+<g transform="translate(22 15)"><rect width="28" height="28" rx="6" fill="#0a66c2"/><text x="6" y="21" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;font-size:17px;font-weight:800;fill:#fff">in</text></g>
+<text x="66" y="35" class="t">LinkedIn</text>
+</svg>
