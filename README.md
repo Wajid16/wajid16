@@ -1,68 +1,90 @@
-# Hi, I'm Wajid Javed 👋
-
-**AI Systems Engineer** — I design and build production-ready AI automation systems using multi-agent architectures, MCP, and workflow orchestration.
-
-Currently pursuing advanced Agentic AI through the [Agent Factory](https://agentfactory.panaversity.org) curriculum while building real systems for businesses.
-
----
-
-## 🔧 What I Build
-
-- **Multi-Agent Systems** — orchestrating AI agents that collaborate to solve business problems
-- **AI Automation Workflows** — end-to-end n8n workflows that eliminate manual operations
-- **RAG & LLM Applications** — retrieval-augmented systems for intelligent knowledge retrieval
-- **AI SaaS Applications** — production-ready platforms like attendance systems and bookkeeping tools
-
----
-
-## 📌 Featured Projects
-
-| Project | Description | Tech |
-|---|---|---|
-| [Maahir](https://github.com/wajid16/Maahir) | AI service orchestrator for Pakistan's informal economy — Google AI Hackathon 2026 submission | Python, FastAPI, Flutter |
-| [smart-school-os](https://github.com/wajid16/smart-school-os) | Offline-first PWA for school attendance scanning | PWA, n8n, Supabase |
-| [AI-Ecommerce-Support-Agent](https://github.com/wajid16/AI-Ecommerce-Support-Agent) | Autonomous Shopify support agent — orders, returns, RAG search | n8n, Claude, RAG, Shopify API |
-| [hisaab-whatsapp-agent](https://github.com/wajid16/hisaab-whatsapp-agent) | WhatsApp bookkeeping agent for kiryana shops, in Roman Urdu | n8n, Gemini, Supabase |
-| [DentAssist-AI](https://github.com/wajid16/DentAssist-AI) | AI booking & support agent for dental clinics | n8n, Supabase, Vercel |
-| [AI-Automation](https://github.com/wajid16/AI-Automation) | Shopify WISMO and returns agents built for a client | n8n, Claude |
-
----
-
-## 🛠️ Tech Stack
-
-**AI & Agents**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Claude AI](https://img.shields.io/badge/Claude_AI-191919?style=flat)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white)
-
-**Workflow & Automation**
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP_Protocol-000000?style=flat)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-
-**Infrastructure**
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wajid16&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="./assets/header.svg" width="100%" alt="Wajid Javed, AI Automation Engineer" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/wajid16?style=for-the-badge&label=followers&color=2f5fd6" alt="Followers" />
-  <img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/wajid16&label=public%20repos&query=%24.public_repos&style=for-the-badge&color=2f5fd6" alt="Public Repos" />
+  <img src="./assets/typing.svg" width="100%" alt="I build AI agents that answer customers, book appointments and keep records" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/wajid-javed160/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://wajid-javed-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:wajidjaved160@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://youtube.com/@PhotiqAI"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Wajid16&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 ---
 
-## 📫 Connect
+## 👋 About me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/wajidjaved160/)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@PhotiqAI)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://wajid-javed-portfolio.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wajidjavedalilanjar@gmail.com)
+```python
+class WajidJaved:
+    role      = "AI Automation Engineer"
+    location  = "Lahore, Pakistan"
+    education = "BS Information Technology, University of Sindh (2025)"
+    builds    = ["AI agents", "n8n automations", "RAG systems", "multi-agent backends"]
+    focus     = "AI that does real work for small businesses: clinics, shops and stores"
+    open_to   = ["AI / automation roles", "internships", "freelance automation projects"]
+```
+
+I like taking a slow, manual business process, like booking a clinic appointment or keeping a shop's credit book, and turning it into an agent that runs on its own.
+
+---
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/Wajid16/DentAssist-AI"><img src="./assets/card-dentassist.svg" width="100%" alt="DentAssist AI" /></a></td>
+    <td width="50%"><a href="https://github.com/Wajid16/hisaab-whatsapp-agent"><img src="./assets/card-hisaab.svg" width="100%" alt="Hisaab" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Wajid16/Maahir"><img src="./assets/card-maahir.svg" width="100%" alt="Maahir" /></a></td>
+    <td width="50%"><a href="https://github.com/Wajid16/AI-Ecommerce-Support-Agent"><img src="./assets/card-ecommerce.svg" width="100%" alt="AI E-commerce Support Agent" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Wajid16/smart-school-os"><img src="./assets/card-school.svg" width="100%" alt="Smart School OS" /></a></td>
+    <td width="50%"><a href="https://github.com/Wajid16/AI-Automation"><img src="./assets/card-automation.svg" width="100%" alt="AI Automation" /></a></td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tech I work with
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,supabase,docker,gcp,js,react,vercel,git,github,vscode&perline=12" alt="Tech stack" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white" alt="Qdrant" />
+  <img src="https://img.shields.io/badge/MCP-111827?style=flat-square" alt="MCP" />
+  <img src="https://img.shields.io/badge/WhatsApp_API-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp API" />
+  <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white" alt="Twilio" />
+</p>
+
+---
+
+## 📈 Activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Wajid16/wajid16/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Wajid16/wajid16/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/Wajid16/wajid16/output/github-snake-dark.svg" alt="Contribution snake animation" />
+  </picture>
+</p>
+
+---
+
+<p align="center">
+  <b>Have a manual process that an AI agent could run? Let's talk.</b>
+</p>
+
+<img src="./assets/footer.svg" width="100%" alt="" />
