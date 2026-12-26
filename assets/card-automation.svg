@@ -14,7 +14,7 @@
 <rect x="1" y="1" width="458" height="3" rx="1.5" fill="url(#bar)" class="shine"/>
 <circle cx="32" cy="40" r="6" fill="#f472b6" class="dot"/>
 <text x="48" y="47" class="h">AI Automation</text>
-<text x="24" y="84" class="d">Client automations for Shopify stores:</text>
-<text x="24" y="106" class="d">order-status (WISMO) and returns agents.</text>
-<rect x="24" y="126" width="45" height="24" rx="12" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="46" y="142" text-anchor="middle" class="chip">n8n</text><rect x="76.8" y="126" width="68" height="24" rx="12" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="111" y="142" text-anchor="middle" class="chip">Claude</text><rect x="152.39999999999998" y="126" width="106" height="24" rx="12" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="205" y="142" text-anchor="middle" class="chip">Shopify API</text><rect x="266.0" y="126" width="60" height="24" rx="12" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="296" y="142" text-anchor="middle" class="chip">Gmail</text>
+<text x="24" y="84" class="d">Email agents for Shopify stores: order</text>
+<text x="24" y="106" class="d">status (WISMO) and returns, built in n8n.</text>
+<rect x="24" y="126" width="45" height="24" rx="12" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="46" y="142" text-anchor="middle" class="chip">n8n</text><rect x="76.8" y="126" width="68" height="24" rx="12" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="111" y="142" text-anchor="middle" class="chip">Gemini</text><rect x="152.39999999999998" y="126" width="106" height="24" rx="12" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="205" y="142" text-anchor="middle" class="chip">Shopify API</text><rect x="266.0" y="126" width="60" height="24" rx="12" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".45"/><text x="296" y="142" text-anchor="middle" class="chip">Gmail</text>
 </svg>
